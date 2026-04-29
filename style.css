@@ -1,0 +1,130 @@
+*{
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+body{
+    background-color: #f2f2f2;
+    font-family: 'Lexend Deca', sans-serif;
+
+    display: flex;
+    justify-content: center;
+    align-items: center;
+
+    min-height: 100vh;
+    padding: 20px;
+}
+
+.container{
+    display: flex;
+    width: 100%;
+    max-width:920px;
+    border-radius: 12px;
+    overflow: hidden;
+
+    box-shadow: 0 10px 25px rgba(0,0,0,0.15);
+}
+
+/* Card Design */
+
+.card{
+    flex: 1;
+    padding: 50px;
+    color: white;
+}
+
+/* Background Colors */
+
+.sedan{
+    background-color: #e38826;
+}
+
+.suv{
+    background-color: #006970;
+}
+
+.luxury{
+    background-color: #004241;
+}
+
+/* Icons */
+
+.icon{
+    width: 65px;
+    margin-bottom: 35px;
+}
+
+/* Heading */
+
+h1{
+    font-family: 'Big Shoulders Display', cursive;
+    font-size: 42px;
+    margin-bottom: 30px;
+    letter-spacing: 2px;
+}
+
+/* Paragraph */
+
+p{
+    font-size: 15px;
+    line-height: 1.8;
+    color: rgba(255,255,255,0.8);
+
+    margin-bottom: 80px;
+}
+
+/* Button */
+
+button{
+    background: white;
+    border: 2px solid white;
+
+    padding: 14px 32px;
+
+    border-radius: 30px;
+
+    font-size: 15px;
+    cursor: pointer;
+
+    transition: 0.3s;
+}
+
+/* Button Colors */
+
+.sedan button{
+    color: #e38826;
+}
+
+.suv button{
+    color: #006970;
+}
+
+.luxury button{
+    color: #004241;
+}
+
+/* Hover Effect */
+
+button:hover{
+    background: transparent;
+    color: white;
+}
+
+/* Mobile Responsive */
+
+@media(max-width: 768px){
+
+    .container{
+        flex-direction: column;
+        width: 100%;
+    }
+
+    .card{
+        padding: 40px;
+    }
+
+    p{
+        margin-bottom: 40px;
+    }
+}
